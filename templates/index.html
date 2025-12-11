@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Crop Health Analyzer</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f9f4; /* light green */
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        h2 {
+            color: #4caf50; /* dark green */
+            text-align: center;
+        }
+
+        form {
+            background-color: #e1f5fe; /* light blue */
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px auto;
+            width: 60%;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        label {
+            font-weight: bold;
+            margin-bottom: 8px;
+            display: inline-block;
+            font-size: 1.1em;
+        }
+
+        input[type="text"] {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+            font-size: 1em;
+        }
+
+        input[type="submit"] {
+            background-color: #4caf50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1.1em;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #388e3c;
+        }
+    </style>
+</head>
+<body>
+    <h2>🌱 Crop Health Prediction Input</h2>
+    <form method="POST" action="/predict">
+        <label>NDVI:</label><input type="text" name="ndvi" required><br><br>
+        <label>Thermal (°C):</label><input type="text" name="thermal" required><br><br>
+        <label>Elevation (m):</label><input type="text" name="elevation" required><br><br>
+        <label>DTM (m):</label><input type="text" name="dtm" required><br><br>
+        <input type="submit" value="Analyze Health">
+    </form>
+</body>
+</html>
+
